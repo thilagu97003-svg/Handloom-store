@@ -1,3 +1,5 @@
+import os
+import requests
 from django.conf import settings
 from django.contrib.auth import authenticate, get_user_model
 from django.contrib.auth.password_validation import validate_password
@@ -27,13 +29,37 @@ def user_data(u):
 
 
 def send_otp_email(user, code):
+    subject = "Your login verification code"
+    text_body = (
+        f"Hi {user.first_name or user.username},\n\n"
+        f"Your verification code is {code}.\n"
+        f"It is valid for 5 minutes. Do not share it with anyone.\n"
+    )
+    brevo_key = os.environ.get("BREVO_API_KEY")
+    if brevo_key:
+        res = requests.post(
+            "https://api.brevo.com/v3/smtp/email",
+            headers={
+                "api-key": brevo_key,
+                "Content-Type": "application/json",
+            },
+            json={
+                "sender": {
+                    "name": "Handloom Crafts",
+                    "email": os.environ.get("EMAIL_HOST_USER", "thilagu97003@gmail.com"),
+                },
+                "to": [{"email": user.email, "name": user.first_name or user.username}],
+                "subject": subject,
+                "textContent": text_body,
+            },
+            timeout=10,
+        )
+        res.raise_for_status()
+        return
+
     send_mail(
-        subject="Your login verification code",
-        message=(
-            f"Hi {user.first_name or user.username},\n\n"
-            f"Your verification code is {code}.\n"
-            f"It is valid for 5 minutes. Do not share it with anyone.\n"
-        ),
+        subject=subject,
+        message=text_body,
         from_email=settings.DEFAULT_FROM_EMAIL,
         recipient_list=[user.email],
     )
