@@ -1,5 +1,8 @@
 import os
 import requests
+import json
+import urllib.error
+import urllib.request
 from django.conf import settings
 from django.contrib.auth import authenticate, get_user_model
 from django.contrib.auth.password_validation import validate_password
@@ -35,27 +38,38 @@ def send_otp_email(user, code):
         f"Your verification code is {code}.\n"
         f"It is valid for 5 minutes. Do not share it with anyone.\n"
     )
-    brevo_key = os.environ.get("BREVO_API_KEY")
+    brevo_key = (os.environ.get("BREVO_API_KEY") or "").strip()
+    sender_email = (
+        os.environ.get("BREVO_SENDER_EMAIL")
+        or os.environ.get("EMAIL_HOST_USER")
+        or "thilagu97003@gmail.com"
+    ).strip()
+
     if brevo_key:
-        res = requests.post(
+        payload = json.dumps({
+            "sender": {"name": "Handloom Crafts", "email": sender_email},
+            "to": [{"email": user.email, "name": user.first_name or user.username}],
+            "subject": subject,
+            "textContent": text_body,
+        }).encode("utf-8")
+
+        req = urllib.request.Request(
             "https://api.brevo.com/v3/smtp/email",
+            data=payload,
             headers={
                 "api-key": brevo_key,
                 "Content-Type": "application/json",
+                "Accept": "application/json",
             },
-            json={
-                "sender": {
-                    "name": "Handloom Crafts",
-                    "email": os.environ.get("EMAIL_HOST_USER", "thilagu97003@gmail.com"),
-                },
-                "to": [{"email": user.email, "name": user.first_name or user.username}],
-                "subject": subject,
-                "textContent": text_body,
-            },
-            timeout=10,
+            method="POST",
         )
-        res.raise_for_status()
-        return
+        try:
+            with urllib.request.urlopen(req, timeout=15) as resp:
+                print("BREVO SUCCESS:", resp.status, resp.read().decode("utf-8"))
+                return
+        except urllib.error.HTTPError as e:
+            print("BREVO HTTP ERROR:", e.code, e.read().decode("utf-8"))
+            raise
 
     send_mail(
         subject=subject,
