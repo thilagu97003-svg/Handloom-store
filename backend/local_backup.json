@@ -1,0 +1,2258 @@
+[
+{
+  "model": "accounts.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1500000$MLXbOsVSzmW4xMvxI4Xaqx$f4VpQsSUrD1vFBs/k3pD/SZ0/KUS2izZ7XLgRVIUrqg=",
+    "last_login": "2026-12-01T11:44:16.909Z",
+    "is_superuser": true,
+    "username": "admin",
+    "first_name": "",
+    "last_name": "",
+    "is_staff": true,
+    "is_active": true,
+    "date_joined": "2026-12-01T11:40:06.583Z",
+    "email": "handloom@gmail.com",
+    "phone": "",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1500000$an0jEcZhwebDfLoXb1Hm68$xnOjUJoO1edsW66s7wjP0JA4Uth5WAPQpyGKDQhdbwg=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "testuser@example.com",
+    "first_name": "Test User",
+    "last_name": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-12-02T07:04:48.809Z",
+    "email": "testuser@example.com",
+    "phone": "",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1500000$DUhmM3LbzhO3uRz2m53ugl$s/Fk8SQalxe/QJNvUsmh47Gy3OPI+Hv7iIsBxZAkjuo=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "thilagavathi@gmail.com",
+    "first_name": "thilaga",
+    "last_name": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-12-02T08:35:31.592Z",
+    "email": "thilagavathi@gmail.com",
+    "phone": "9876543210",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1500000$4ICjRZhkE0k7TBrtp9pD6T$ZZ1b9r0eE5qsDPZJhYfpnT5v55QxJxfMD3twlO8v+ac=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "thilagu97003@gmail.com",
+    "first_name": "Thilagu",
+    "last_name": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-12-02T08:38:05.707Z",
+    "email": "thilagu97003@gmail.com",
+    "phone": "6369982741",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1500000$rAxwJ2ydQvBWTM6MnrqeQo$MuggXezOq6+6IoMefcWhjjCiXVu2mTX7DlHJv2wfVxw=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "thilthilagu23@gmail.com",
+    "first_name": "thilagavathi",
+    "last_name": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-12-02T08:42:39.895Z",
+    "email": "thilthilagu23@gmail.com",
+    "phone": "6369982741",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1500000$EQrEDMD82bZ3i7ZIQzuRNW$tsPBdggTvNH1Wi+jv+jv4BeuR7Vw28NMH/hUHoFejjY=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "krishi17@gmail.com",
+    "first_name": "krihsika",
+    "last_name": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-12-03T05:49:08.283Z",
+    "email": "krishi17@gmail.com",
+    "phone": "9876543210",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1500000$aLl8VeEsyvdq1yCmUXX4W1$qQfw+RkWgJyfi1UJI8s0VDftSTgyJr1kg/5wucSACwM=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "devikamani1215@gmail.com",
+    "first_name": "devika",
+    "last_name": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-12-03T05:52:21.159Z",
+    "email": "devikamani1215@gmail.com",
+    "phone": "9876543210",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1500000$xeYsTa3pLP7s0Hi9xjgIoK$+D9V7GuvtStE7wqdGxdCLg8an/L0SAxSgNjuZU335Os=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "devikamani1512@gmail.com",
+    "first_name": "devika",
+    "last_name": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-12-03T05:58:03.361Z",
+    "email": "devikamani1512@gmail.com",
+    "phone": "9876543210",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1500000$z9JVLevyuH92hJYizu4af3$EtT9eDixoiIZkr5HUrWqEFNxiGz1tAysoeDbQqaouVc=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "rajantony321@gmail.com",
+    "first_name": "Anthonyraj",
+    "last_name": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-12-03T08:48:41.808Z",
+    "email": "rajantony321@gmail.com",
+    "phone": "9876543210",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.loginotp",
+  "pk": 1,
+  "fields": {
+    "user": [
+      "testuser@example.com"
+    ],
+    "code_hash": "pbkdf2_sha256$1500000$1HBYYvbkUvMVPEVLFnAl9J$kPK82QhZEnZJ52MhlbjcQ4l+Xs3fjZCOq0FvyZaGxe4=",
+    "created_at": "2026-12-02T07:04:53.611Z",
+    "expires_at": "2026-12-02T07:09:53.611Z",
+    "attempts": 1,
+    "is_used": true
+  }
+},
+{
+  "model": "accounts.loginotp",
+  "pk": 2,
+  "fields": {
+    "user": [
+      "testuser@example.com"
+    ],
+    "code_hash": "pbkdf2_sha256$1500000$7MjmjQk66hJWOqg5C8EanK$iuYV6koAi23VpuMpJd1EXvcsL0QGlPW7vdZN120whTE=",
+    "created_at": "2026-12-02T07:06:30.759Z",
+    "expires_at": "2026-12-02T07:11:30.759Z",
+    "attempts": 1,
+    "is_used": true
+  }
+},
+{
+  "model": "accounts.loginotp",
+  "pk": 3,
+  "fields": {
+    "user": [
+      "thilagavathi@gmail.com"
+    ],
+    "code_hash": "pbkdf2_sha256$1500000$62WG93e7zjpGhQAhB3Yu9J$tbWrcuNAanZebSrqnQEq5HgyPV5skfnpthFqFL3lVag=",
+    "created_at": "2026-12-02T08:36:25.415Z",
+    "expires_at": "2026-12-02T08:41:25.392Z",
+    "attempts": 0,
+    "is_used": false
+  }
+},
+{
+  "model": "accounts.loginotp",
+  "pk": 4,
+  "fields": {
+    "user": [
+      "thilagu97003@gmail.com"
+    ],
+    "code_hash": "pbkdf2_sha256$1500000$kSCPOGf2gS8ntWUte1gwLH$JSwEyjrNjP60FHUwiQxMWDaMoatu8ZK3gQNV828zvSA=",
+    "created_at": "2026-12-02T08:38:17.849Z",
+    "expires_at": "2026-12-02T08:43:17.849Z",
+    "attempts": 0,
+    "is_used": true
+  }
+},
+{
+  "model": "accounts.loginotp",
+  "pk": 5,
+  "fields": {
+    "user": [
+      "thilagu97003@gmail.com"
+    ],
+    "code_hash": "pbkdf2_sha256$1500000$RxAoJUtFzeCJAhK6nRtjc7$7dBseUIdyelgn+ZwL9DP6Hzsbv2iM81GFKG7X1y+vI4=",
+    "created_at": "2026-12-02T08:38:52.310Z",
+    "expires_at": "2026-12-02T08:43:52.309Z",
+    "attempts": 0,
+    "is_used": true
+  }
+},
+{
+  "model": "accounts.loginotp",
+  "pk": 6,
+  "fields": {
+    "user": [
+      "thilagu97003@gmail.com"
+    ],
+    "code_hash": "pbkdf2_sha256$1500000$lEA9bRF7jHD4GAuvjx4G17$fgldThFCHw4m7XyoQdu0E9ccNw/z1LIrsiF0WyWXZQs=",
+    "created_at": "2026-12-02T08:40:04.753Z",
+    "expires_at": "2026-12-02T08:45:04.753Z",
+    "attempts": 0,
+    "is_used": true
+  }
+},
+{
+  "model": "accounts.loginotp",
+  "pk": 7,
+  "fields": {
+    "user": [
+      "thilthilagu23@gmail.com"
+    ],
+    "code_hash": "pbkdf2_sha256$1500000$TGbmD1s2fV11qAonMB3yjg$PkqpFgvLM7kSmEamp2B3XfQ3r3egnFAy5B8KpfG7mMY=",
+    "created_at": "2026-12-02T08:42:54.204Z",
+    "expires_at": "2026-12-02T08:47:54.204Z",
+    "attempts": 0,
+    "is_used": false
+  }
+},
+{
+  "model": "accounts.loginotp",
+  "pk": 8,
+  "fields": {
+    "user": [
+      "thilagu97003@gmail.com"
+    ],
+    "code_hash": "pbkdf2_sha256$1500000$bgvCciKRrDrz6QkGA7sgaq$w4aLn53W0zXc10mw/1iiCqfTGI+QJCtx5IArpMOYZKk=",
+    "created_at": "2026-12-02T09:13:30.060Z",
+    "expires_at": "2026-12-02T09:18:30.059Z",
+    "attempts": 0,
+    "is_used": true
+  }
+},
+{
+  "model": "accounts.loginotp",
+  "pk": 9,
+  "fields": {
+    "user": [
+      "krishi17@gmail.com"
+    ],
+    "code_hash": "pbkdf2_sha256$1500000$55IbsgMRPdrCffnsxFQ2eZ$CiLMTEn4z/ocYg0ykXfDbrbziataC3280QpeU1RV/w4=",
+    "created_at": "2026-12-03T05:49:18.104Z",
+    "expires_at": "2026-12-03T05:54:18.104Z",
+    "attempts": 0,
+    "is_used": false
+  }
+},
+{
+  "model": "accounts.loginotp",
+  "pk": 10,
+  "fields": {
+    "user": [
+      "devikamani1215@gmail.com"
+    ],
+    "code_hash": "pbkdf2_sha256$1500000$GtFyldIKduZ2TizEU5Lklj$hw8/VU77hUKordjBDr/G6g4egerK+LSY4s0XwYDbqAI=",
+    "created_at": "2026-12-03T05:52:35.988Z",
+    "expires_at": "2026-12-03T05:57:35.987Z",
+    "attempts": 0,
+    "is_used": false
+  }
+},
+{
+  "model": "accounts.loginotp",
+  "pk": 11,
+  "fields": {
+    "user": [
+      "devikamani1512@gmail.com"
+    ],
+    "code_hash": "pbkdf2_sha256$1500000$0o9t33Ti5fJMSFG9XX7jdL$5aXAFxOY+ZwdzmRNa9Sg+fGQdYRyqq8Dcqu11MZZDvs=",
+    "created_at": "2026-12-03T05:58:15.959Z",
+    "expires_at": "2026-12-03T06:03:15.958Z",
+    "attempts": 1,
+    "is_used": true
+  }
+},
+{
+  "model": "accounts.loginotp",
+  "pk": 12,
+  "fields": {
+    "user": [
+      "thilagu97003@gmail.com"
+    ],
+    "code_hash": "pbkdf2_sha256$1500000$oq7a2t9uW0ZOHVA4fnrhGK$OEhJQ715k4SWS3GJ46OZHgCvZooru7Uuql64l53hALM=",
+    "created_at": "2026-12-03T08:13:13.427Z",
+    "expires_at": "2026-12-03T08:18:13.426Z",
+    "attempts": 1,
+    "is_used": true
+  }
+},
+{
+  "model": "accounts.loginotp",
+  "pk": 13,
+  "fields": {
+    "user": [
+      "rajantony321@gmail.com"
+    ],
+    "code_hash": "pbkdf2_sha256$1500000$JaTCTs7RwYAl5jqxCfsAzw$2V6usSsWSoIUCGUFgDeRDVa4wTYcO0vIQwIUfHAcsWk=",
+    "created_at": "2026-12-03T08:48:55.791Z",
+    "expires_at": "2026-12-03T08:53:55.791Z",
+    "attempts": 1,
+    "is_used": true
+  }
+},
+{
+  "model": "accounts.loginotp",
+  "pk": 14,
+  "fields": {
+    "user": [
+      "thilagu97003@gmail.com"
+    ],
+    "code_hash": "pbkdf2_sha256$1500000$SgDEYFVNdZ9qRgwlyNpFLh$svbyOEGfx1reItz0k/d8PkkYKTDePby9j8rpunqXIEA=",
+    "created_at": "2026-12-03T10:50:09.813Z",
+    "expires_at": "2026-12-03T10:55:09.813Z",
+    "attempts": 1,
+    "is_used": true
+  }
+},
+{
+  "model": "accounts.loginotp",
+  "pk": 15,
+  "fields": {
+    "user": [
+      "thilagu97003@gmail.com"
+    ],
+    "code_hash": "pbkdf2_sha256$1500000$J34ZCFgUh335rFyAL2UQk8$kSLQZQkAmhnnky0YNdWBmw7ARnQDSNH8tzbU2klEAmk=",
+    "created_at": "2026-12-03T13:31:45.987Z",
+    "expires_at": "2026-12-03T13:36:45.986Z",
+    "attempts": 1,
+    "is_used": true
+  }
+},
+{
+  "model": "store.category",
+  "pk": 1,
+  "fields": {
+    "name": "Sarees",
+    "slug": "sarees",
+    "image": "",
+    "is_active": true
+  }
+},
+{
+  "model": "store.category",
+  "pk": 2,
+  "fields": {
+    "name": "Men's Wear",
+    "slug": "mens-wear",
+    "image": "categories/handloom-cotton-shirt-indigo-1.jpg",
+    "is_active": true
+  }
+},
+{
+  "model": "store.category",
+  "pk": 3,
+  "fields": {
+    "name": "Women's Wear",
+    "slug": "womens-wear",
+    "image": "categories/cotton-kurti-coral-1.jpg",
+    "is_active": true
+  }
+},
+{
+  "model": "store.category",
+  "pk": 4,
+  "fields": {
+    "name": "Home Textiles",
+    "slug": "home-textiles",
+    "image": "categories/cotton-bedsheet-pastel-stripes-1.jpg",
+    "is_active": true
+  }
+},
+{
+  "model": "store.category",
+  "pk": 5,
+  "fields": {
+    "name": "Accessories",
+    "slug": "accessories",
+    "image": "categories/cotton-tote-bag-natural-1.jpg",
+    "is_active": true
+  }
+},
+{
+  "model": "store.product",
+  "pk": 1,
+  "fields": {
+    "category": 1,
+    "name": "Chettinad Cotton Saree - Pink",
+    "slug": "chettinad-cotton-saree-pink",
+    "description": "A classic Chettinad cotton saree, handwoven by skilled artisans of Tamil Nadu. Soft, breathable and light on the skin, it is perfect for everyday wear and festive occasions. The traditional plain weave with a contrast border gives it a timeless look, and the fabric gets softer with every wash.",
+    "price": "1499.00",
+    "discount_price": "1299.00",
+    "stock": 10,
+    "fabric": "Cotton",
+    "weave": "Plain",
+    "gsm": 100,
+    "color": "Maroon",
+    "care_instructions": "Cold wash, dry in shade",
+    "is_featured": false,
+    "is_active": true,
+    "created_at": "2026-12-01T12:46:23.796Z"
+  }
+},
+{
+  "model": "store.product",
+  "pk": 2,
+  "fields": {
+    "category": 1,
+    "name": "Kanchipuram Silk Saree - Purple & Orange",
+    "slug": "kanchipuram-silk-saree-purple-orange",
+    "description": "A rich purple silk saree with a contrast orange border and gold zari motifs. Woven for weddings and festive evenings, it has a lustrous finish and a graceful fall.",
+    "price": "8999.00",
+    "discount_price": "7999.00",
+    "stock": 6,
+    "fabric": "Mulberry silk with zari",
+    "weave": "Plain weave with extra-weft zari",
+    "gsm": 210,
+    "color": "Maroon",
+    "care_instructions": "Dry clean only. Do not wring. Store folded in a muslin cloth and refold every few months.",
+    "is_featured": true,
+    "is_active": true,
+    "created_at": "2026-12-01T16:28:59.639Z"
+  }
+},
+{
+  "model": "store.product",
+  "pk": 3,
+  "fields": {
+    "category": 1,
+    "name": "Chettinad Cotton Saree - Mustard",
+    "slug": "chettinad-cotton-saree-mustard",
+    "description": "A bold mustard checked cotton saree in the Chettinad tradition. Thick, breathable and ideal for hot weather and everyday wear.",
+    "price": "1499.00",
+    "discount_price": "1299.00",
+    "stock": 14,
+    "fabric": "Cotton",
+    "weave": "Plain weave (checks)",
+    "gsm": 110,
+    "color": "Mustard",
+    "care_instructions": "Wash separately in cold water for the first wash as the colour may bleed. Dry in shade.",
+    "is_featured": true,
+    "is_active": true,
+    "created_at": "2026-12-01T16:31:16.810Z"
+  }
+},
+{
+  "model": "store.product",
+  "pk": 4,
+  "fields": {
+    "category": 1,
+    "name": "Kovai Cotton Saree - Sky Blue",
+    "slug": "kovai-cotton-saree-sky-blue",
+    "description": "A light sky blue cotton saree finished with a navy zari border. Soft on the skin and easy to drape for office or festive wear.",
+    "price": "1799.00",
+    "discount_price": "1599.00",
+    "stock": 12,
+    "fabric": "Cotton with zari border",
+    "weave": "Plain weave with zari border",
+    "gsm": 120,
+    "color": "Sky Blue",
+    "care_instructions": "Cold wash and do not rub the zari border. Dry in shade, iron on medium heat.",
+    "is_featured": false,
+    "is_active": true,
+    "created_at": "2026-12-01T16:31:16.853Z"
+  }
+},
+{
+  "model": "store.product",
+  "pk": 5,
+  "fields": {
+    "category": 1,
+    "name": "Mangalagiri Cotton Saree - Navy",
+    "slug": "mangalagiri-cotton-saree-navy",
+    "description": "A deep navy Mangalagiri-style cotton saree with a contrast red nizam border. Crisp texture that holds its drape through the day.",
+    "price": "1699.00",
+    "discount_price": null,
+    "stock": 10,
+    "fabric": "Cotton",
+    "weave": "Plain weave with nizam border",
+    "gsm": 115,
+    "color": "Navy",
+    "care_instructions": "Wash in cold water with mild detergent. Wash dark colours separately the first time. Dry in shade, iron on medium heat.",
+    "is_featured": false,
+    "is_active": true,
+    "created_at": "2026-12-01T16:31:16.902Z"
+  }
+},
+{
+  "model": "store.product",
+  "pk": 6,
+  "fields": {
+    "category": 1,
+    "name": "Handloom Linen Saree - Cream Floral",
+    "slug": "handloom-linen-saree-cream-floral",
+    "description": "A breezy cream linen blend saree with hand-painted floral motifs and a natural slub texture. Lightweight, elegant and wonderfully cool.",
+    "price": "2499.00",
+    "discount_price": "2199.00",
+    "stock": 8,
+    "fabric": "Linen cotton blend",
+    "weave": "Plain weave",
+    "gsm": 150,
+    "color": "Sage Green",
+    "care_instructions": "Gentle hand wash. Iron while slightly damp for the best finish.",
+    "is_featured": true,
+    "is_active": true,
+    "created_at": "2026-12-01T16:31:16.947Z"
+  }
+},
+{
+  "model": "store.product",
+  "pk": 7,
+  "fields": {
+    "category": 1,
+    "name": "Soft Silk Saree - Peacock Green",
+    "slug": "soft-silk-saree-peacock-green",
+    "description": "A peacock green soft silk saree with a woven diamond pattern. Light to wear with a subtle sheen for parties and functions.",
+    "price": "4999.00",
+    "discount_price": "4499.00",
+    "stock": 6,
+    "fabric": "Soft silk",
+    "weave": "Jacquard weave",
+    "gsm": 180,
+    "color": "Peacock Green",
+    "care_instructions": "Dry clean recommended. Avoid direct sunlight and store in a cotton bag.",
+    "is_featured": true,
+    "is_active": true,
+    "created_at": "2026-12-01T16:31:16.996Z"
+  }
+},
+{
+  "model": "store.product",
+  "pk": 8,
+  "fields": {
+    "category": 2,
+    "name": "Plain weave (chevron print)",
+    "slug": "plain-weave-chevron-print",
+    "description": "A relaxed indigo striped shirt made from handloom cotton. Comfortable, breathable and easy to dress up or down.",
+    "price": "1199.00",
+    "discount_price": "999.00",
+    "stock": 17,
+    "fabric": "Cotton",
+    "weave": "Plain weave (stripes)",
+    "gsm": 130,
+    "color": "Indigo",
+    "care_instructions": "Machine wash cold with similar colours. Iron on medium heat.",
+    "is_featured": false,
+    "is_active": true,
+    "created_at": "2026-12-01T16:31:17.038Z"
+  }
+},
+{
+  "model": "store.product",
+  "pk": 9,
+  "fields": {
+    "category": 2,
+    "name": "Cotton Veshti - White with Gold Border",
+    "slug": "cotton-veshti-white-gold-border",
+    "description": "A traditional white cotton veshti with a gold jari border. A classic choice for festivals, temples and ceremonies.",
+    "price": "899.00",
+    "discount_price": null,
+    "stock": 20,
+    "fabric": "Cotton",
+    "weave": "Plain weave with jari border",
+    "gsm": 115,
+    "color": "White",
+    "care_instructions": "Hand wash with mild soap. Starch lightly if you like a crisp look. Dry in shade.",
+    "is_featured": true,
+    "is_active": true,
+    "created_at": "2026-12-01T16:31:17.080Z"
+  }
+},
+{
+  "model": "store.product",
+  "pk": 10,
+  "fields": {
+    "category": 2,
+    "name": "Cotton Angavastram - Cream",
+    "slug": "cotton-angavastram-cream",
+    "description": "A cream angavastram with a maroon border, perfect to pair with a veshti or kurta. Soft and lightweight.",
+    "price": "499.00",
+    "discount_price": null,
+    "stock": 25,
+    "fabric": "Cotton",
+    "weave": "Plain weave",
+    "gsm": 95,
+    "color": "Cream",
+    "care_instructions": "Gentle hand wash. Dry in shade.",
+    "is_featured": false,
+    "is_active": true,
+    "created_at": "2026-12-01T16:31:17.126Z"
+  }
+},
+{
+  "model": "store.product",
+  "pk": 11,
+  "fields": {
+    "category": 2,
+    "name": "Cotton Slub Kurta - Mustard",
+    "slug": "cotton-slub-kurta-mustard",
+    "description": "A mustard slub cotton kurta with a natural textured look. Roomy fit for all-day comfort.",
+    "price": "1299.00",
+    "discount_price": "1099.00",
+    "stock": 16,
+    "fabric": "Cotton slub",
+    "weave": "Plain weave",
+    "gsm": 140,
+    "color": "Mustard",
+    "care_instructions": "Machine wash cold. Iron inside out on medium heat.",
+    "is_featured": false,
+    "is_active": true,
+    "created_at": "2026-12-01T16:31:17.171Z"
+  }
+},
+{
+  "model": "store.product",
+  "pk": 12,
+  "fields": {
+    "category": 3,
+    "name": "Cotton Kurti - Coral",
+    "slug": "cotton-kurti-coral",
+    "description": "A bright coral cotton kurti with a woven diamond texture. Soft, light and perfect for daily wear.",
+    "price": "999.00",
+    "discount_price": "849.00",
+    "stock": 19,
+    "fabric": "Cotton",
+    "weave": "Plain weave with jacquard motif",
+    "gsm": 125,
+    "color": "Coral",
+    "care_instructions": "Machine wash cold. Iron inside out on medium heat.",
+    "is_featured": true,
+    "is_active": true,
+    "created_at": "2026-12-01T16:31:17.215Z"
+  }
+},
+{
+  "model": "store.product",
+  "pk": 13,
+  "fields": {
+    "category": 3,
+    "name": "Cotton Dress Material - Teal",
+    "slug": "cotton-dress-material-teal",
+    "description": "Unstitched teal checked cotton dress material that you can tailor to your own style. Good body and soft hand feel.",
+    "price": "1399.00",
+    "discount_price": null,
+    "stock": 15,
+    "fabric": "Cotton",
+    "weave": "Plain weave (checks)",
+    "gsm": 120,
+    "color": "Teal",
+    "care_instructions": "Wash in cold water with mild detergent. Wash dark colours separately the first time. Dry in shade, iron on medium heat.",
+    "is_featured": false,
+    "is_active": true,
+    "created_at": "2026-12-01T16:31:17.260Z"
+  }
+},
+{
+  "model": "store.product",
+  "pk": 14,
+  "fields": {
+    "category": 3,
+    "name": "Cotton Dupatta - Mustard Stripes",
+    "slug": "cotton-dupatta-mustard-stripes",
+    "description": "A mustard dupatta with maroon stripes. Light and airy, it pairs well with plain kurtis and suits.",
+    "price": "699.00",
+    "discount_price": "599.00",
+    "stock": 22,
+    "fabric": "Cotton",
+    "weave": "Plain weave (stripes)",
+    "gsm": 80,
+    "color": "Mustard",
+    "care_instructions": "Gentle hand wash in cold water. Dry in shade.",
+    "is_featured": false,
+    "is_active": true,
+    "created_at": "2026-12-01T16:31:17.308Z"
+  }
+},
+{
+  "model": "store.product",
+  "pk": 15,
+  "fields": {
+    "category": 3,
+    "name": "Wool Cotton Stole - Printed Floral",
+    "slug": "wool-cotton-stole-printed-floral",
+    "description": "A charcoal checked stole in a warm wool and cotton blend. Soft against the skin for cool evenings.",
+    "price": "899.00",
+    "discount_price": null,
+    "stock": 12,
+    "fabric": "Wool cotton blend",
+    "weave": "Twill weave",
+    "gsm": 140,
+    "color": "Charcoal",
+    "care_instructions": "Hand wash cold and dry flat. Do not wring.",
+    "is_featured": false,
+    "is_active": true,
+    "created_at": "2026-12-01T16:31:17.351Z"
+  }
+},
+{
+  "model": "store.product",
+  "pk": 16,
+  "fields": {
+    "category": 4,
+    "name": "Cotton Bedsheet - Pastel Stripes",
+    "slug": "cotton-bedsheet-pastel-stripes",
+    "description": "A soft pastel blue striped double bedsheet with two pillow covers. Breathable cotton that gets softer with every wash.",
+    "price": "1599.00",
+    "discount_price": "1399.00",
+    "stock": 14,
+    "fabric": "Cotton",
+    "weave": "Plain weave (stripes)",
+    "gsm": 160,
+    "color": "Pastel Blue",
+    "care_instructions": "Warm wash. Avoid bleach. Dry in shade.",
+    "is_featured": true,
+    "is_active": true,
+    "created_at": "2026-12-01T16:31:17.401Z"
+  }
+},
+{
+  "model": "store.product",
+  "pk": 17,
+  "fields": {
+    "category": 4,
+    "name": "Cushion Cover - Rust Jacquard",
+    "slug": "cushion-cover-rust-jacquard",
+    "description": "A rust coloured cushion cover with a woven diamond pattern. Adds a warm handloom touch to sofas and beds.",
+    "price": "699.00",
+    "discount_price": "599.00",
+    "stock": 24,
+    "fabric": "Cotton jacquard",
+    "weave": "Jacquard weave",
+    "gsm": 220,
+    "color": "Rust",
+    "care_instructions": "Spot clean or gentle machine wash. Iron on low heat.",
+    "is_featured": false,
+    "is_active": true,
+    "created_at": "2026-12-01T16:31:17.448Z"
+  }
+},
+{
+  "model": "store.product",
+  "pk": 18,
+  "fields": {
+    "category": 4,
+    "name": "Table Runner - Natural with Border",
+    "slug": "table-runner-natural-border",
+    "description": "A natural cotton table runner with a brown border. Gives dining tables a simple, earthy look.",
+    "price": "599.00",
+    "discount_price": null,
+    "stock": 18,
+    "fabric": "Cotton",
+    "weave": "Dobby weave",
+    "gsm": 180,
+    "color": "Natural",
+    "care_instructions": "Wash in cold water with mild detergent. Wash dark colours separately the first time. Dry in shade, iron on medium heat.",
+    "is_featured": false,
+    "is_active": true,
+    "created_at": "2026-12-01T16:31:17.493Z"
+  }
+},
+{
+  "model": "store.product",
+  "pk": 19,
+  "fields": {
+    "category": 4,
+    "name": "Terry Cotton Towel - Teal",
+    "slug": "terry-cotton-towel-teal",
+    "description": "A thick teal terry towel that absorbs water fast and dries quickly. Soft loops made from cotton.",
+    "price": "449.00",
+    "discount_price": null,
+    "stock": 30,
+    "fabric": "Cotton terry",
+    "weave": "Pile (terry) weave",
+    "gsm": 400,
+    "color": "Teal",
+    "care_instructions": "Warm wash. Do not use fabric softener as it reduces absorbency.",
+    "is_featured": false,
+    "is_active": true,
+    "created_at": "2026-12-01T16:31:17.534Z"
+  }
+},
+{
+  "model": "store.product",
+  "pk": 20,
+  "fields": {
+    "category": 4,
+    "name": "Cotton Curtain - Beige Stripes",
+    "slug": "cotton-curtain-beige-stripes",
+    "description": "A beige striped cotton curtain panel for doors and windows. Filters sunlight softly and hangs well.",
+    "price": "1299.00",
+    "discount_price": "1099.00",
+    "stock": 10,
+    "fabric": "Cotton",
+    "weave": "Plain weave (stripes)",
+    "gsm": 170,
+    "color": "Beige",
+    "care_instructions": "Machine wash gentle. Dry in shade and iron on medium heat.",
+    "is_featured": false,
+    "is_active": true,
+    "created_at": "2026-12-01T16:31:17.580Z"
+  }
+},
+{
+  "model": "store.product",
+  "pk": 21,
+  "fields": {
+    "category": 5,
+    "name": "Cotton Tote Bag - Natural",
+    "slug": "cotton-tote-bag-natural",
+    "description": "A sturdy natural cotton canvas tote with a strong handle. Roomy enough for daily shopping and books.",
+    "price": "399.00",
+    "discount_price": "349.00",
+    "stock": 35,
+    "fabric": "Cotton canvas",
+    "weave": "Plain weave",
+    "gsm": 280,
+    "color": "Natural",
+    "care_instructions": "Spot clean with a damp cloth. Dry in shade.",
+    "is_featured": false,
+    "is_active": true,
+    "created_at": "2026-12-01T16:31:17.627Z"
+  }
+},
+{
+  "model": "store.product",
+  "pk": 22,
+  "fields": {
+    "category": 5,
+    "name": "Handloom Scarf - Maroon Check",
+    "slug": "handloom-scarf-maroon-check",
+    "description": "A maroon checked scarf in soft handloom cotton. A simple accessory that works with any outfit.",
+    "price": "549.00",
+    "discount_price": null,
+    "stock": 20,
+    "fabric": "Cotton",
+    "weave": "Plain weave (checks)",
+    "gsm": 110,
+    "color": "Maroon",
+    "care_instructions": "Gentle hand wash. Dry in shade.",
+    "is_featured": true,
+    "is_active": true,
+    "created_at": "2026-12-01T16:31:17.672Z"
+  }
+},
+{
+  "model": "store.product",
+  "pk": 23,
+  "fields": {
+    "category": 5,
+    "name": "Indigo Jacquard Pouch",
+    "slug": "indigo-jacquard-pouch",
+    "description": "A small indigo pouch in woven jacquard cotton with a zip. Handy for cosmetics, cards and small essentials.",
+    "price": "299.00",
+    "discount_price": null,
+    "stock": 38,
+    "fabric": "Cotton jacquard",
+    "weave": "Jacquard weave",
+    "gsm": 250,
+    "color": "Indigo",
+    "care_instructions": "Spot clean only.",
+    "is_featured": false,
+    "is_active": true,
+    "created_at": "2026-12-01T16:31:17.713Z"
+  }
+},
+{
+  "model": "store.productimage",
+  "pk": 1,
+  "fields": {
+    "product": 1,
+    "image": "products/chettinad.avif",
+    "is_primary": false
+  }
+},
+{
+  "model": "store.productimage",
+  "pk": 2,
+  "fields": {
+    "product": 2,
+    "image": "products/kanchipuram-silk-saree-maroon-1.jpg",
+    "is_primary": false
+  }
+},
+{
+  "model": "store.productimage",
+  "pk": 5,
+  "fields": {
+    "product": 3,
+    "image": "products/chettinad-cotton-saree-mustard-2.jpg",
+    "is_primary": false
+  }
+},
+{
+  "model": "store.productimage",
+  "pk": 7,
+  "fields": {
+    "product": 4,
+    "image": "products/kovai-cotton-saree-sky-blue-2.jpg",
+    "is_primary": false
+  }
+},
+{
+  "model": "store.productimage",
+  "pk": 8,
+  "fields": {
+    "product": 5,
+    "image": "products/mangalagiri-cotton-saree-navy-1.jpg",
+    "is_primary": false
+  }
+},
+{
+  "model": "store.productimage",
+  "pk": 10,
+  "fields": {
+    "product": 6,
+    "image": "products/handloom-linen-saree-sage-green-1.jpg",
+    "is_primary": false
+  }
+},
+{
+  "model": "store.productimage",
+  "pk": 13,
+  "fields": {
+    "product": 7,
+    "image": "products/soft-silk-saree-peacock-green-2.jpg",
+    "is_primary": false
+  }
+},
+{
+  "model": "store.productimage",
+  "pk": 15,
+  "fields": {
+    "product": 8,
+    "image": "products/handloom-cotton-shirt-indigo-2.jpg",
+    "is_primary": false
+  }
+},
+{
+  "model": "store.productimage",
+  "pk": 17,
+  "fields": {
+    "product": 9,
+    "image": "products/cotton-veshti-white-gold-border-2.jpg",
+    "is_primary": false
+  }
+},
+{
+  "model": "store.productimage",
+  "pk": 19,
+  "fields": {
+    "product": 10,
+    "image": "products/cotton-angavastram-cream-2.jpg",
+    "is_primary": false
+  }
+},
+{
+  "model": "store.productimage",
+  "pk": 21,
+  "fields": {
+    "product": 11,
+    "image": "products/cotton-slub-kurta-mustard-2.jpg",
+    "is_primary": false
+  }
+},
+{
+  "model": "store.productimage",
+  "pk": 23,
+  "fields": {
+    "product": 12,
+    "image": "products/cotton-kurti-coral-2.jpg",
+    "is_primary": false
+  }
+},
+{
+  "model": "store.productimage",
+  "pk": 24,
+  "fields": {
+    "product": 13,
+    "image": "products/cotton-dress-material-teal-1.jpg",
+    "is_primary": false
+  }
+},
+{
+  "model": "store.productimage",
+  "pk": 26,
+  "fields": {
+    "product": 14,
+    "image": "products/cotton-dupatta-mustard-stripes-1.jpg",
+    "is_primary": false
+  }
+},
+{
+  "model": "store.productimage",
+  "pk": 29,
+  "fields": {
+    "product": 15,
+    "image": "products/wool-cotton-stole-charcoal-2.jpg",
+    "is_primary": false
+  }
+},
+{
+  "model": "store.productimage",
+  "pk": 31,
+  "fields": {
+    "product": 16,
+    "image": "products/cotton-bedsheet-pastel-stripes-2.jpg",
+    "is_primary": false
+  }
+},
+{
+  "model": "store.productimage",
+  "pk": 33,
+  "fields": {
+    "product": 17,
+    "image": "products/cushion-cover-rust-jacquard-2.jpg",
+    "is_primary": false
+  }
+},
+{
+  "model": "store.productimage",
+  "pk": 35,
+  "fields": {
+    "product": 18,
+    "image": "products/table-runner-natural-border-2.jpg",
+    "is_primary": false
+  }
+},
+{
+  "model": "store.productimage",
+  "pk": 36,
+  "fields": {
+    "product": 19,
+    "image": "products/terry-cotton-towel-teal-1.jpg",
+    "is_primary": false
+  }
+},
+{
+  "model": "store.productimage",
+  "pk": 38,
+  "fields": {
+    "product": 20,
+    "image": "products/cotton-curtain-beige-stripes-1.jpg",
+    "is_primary": false
+  }
+},
+{
+  "model": "store.productimage",
+  "pk": 40,
+  "fields": {
+    "product": 21,
+    "image": "products/cotton-tote-bag-natural-1.jpg",
+    "is_primary": false
+  }
+},
+{
+  "model": "store.productimage",
+  "pk": 42,
+  "fields": {
+    "product": 22,
+    "image": "products/handloom-scarf-maroon-check-1.jpg",
+    "is_primary": false
+  }
+},
+{
+  "model": "store.productimage",
+  "pk": 44,
+  "fields": {
+    "product": 23,
+    "image": "products/indigo-jacquard-pouch-1.jpg",
+    "is_primary": false
+  }
+},
+{
+  "model": "store.productimage",
+  "pk": 46,
+  "fields": {
+    "product": 20,
+    "image": "products/cotton_curtains.jpg",
+    "is_primary": true
+  }
+},
+{
+  "model": "store.productimage",
+  "pk": 47,
+  "fields": {
+    "product": 23,
+    "image": "products/indigo_jacquard_pouch.jpg",
+    "is_primary": true
+  }
+},
+{
+  "model": "store.productimage",
+  "pk": 48,
+  "fields": {
+    "product": 22,
+    "image": "products/handloom_scarf_marron.jpg",
+    "is_primary": true
+  }
+},
+{
+  "model": "store.productimage",
+  "pk": 49,
+  "fields": {
+    "product": 21,
+    "image": "products/cotton_tote_bag_2.jpg",
+    "is_primary": false
+  }
+},
+{
+  "model": "store.productimage",
+  "pk": 50,
+  "fields": {
+    "product": 21,
+    "image": "products/cotton_tote_bag.jpg",
+    "is_primary": true
+  }
+},
+{
+  "model": "store.productimage",
+  "pk": 51,
+  "fields": {
+    "product": 23,
+    "image": "products/indigo_jacquard_pouch_2.jpg",
+    "is_primary": false
+  }
+},
+{
+  "model": "store.productimage",
+  "pk": 52,
+  "fields": {
+    "product": 22,
+    "image": "products/handloom_scarf_marron_2.jpg",
+    "is_primary": false
+  }
+},
+{
+  "model": "store.productimage",
+  "pk": 53,
+  "fields": {
+    "product": 20,
+    "image": "products/cotton_curtains_2.jpg",
+    "is_primary": false
+  }
+},
+{
+  "model": "store.productimage",
+  "pk": 54,
+  "fields": {
+    "product": 19,
+    "image": "products/terry_towel.jpg",
+    "is_primary": true
+  }
+},
+{
+  "model": "store.productimage",
+  "pk": 55,
+  "fields": {
+    "product": 19,
+    "image": "products/terry_towel_2.jpg",
+    "is_primary": false
+  }
+},
+{
+  "model": "store.productimage",
+  "pk": 56,
+  "fields": {
+    "product": 18,
+    "image": "products/table_runner.jpg",
+    "is_primary": true
+  }
+},
+{
+  "model": "store.productimage",
+  "pk": 57,
+  "fields": {
+    "product": 18,
+    "image": "products/table_runner_2.jpg",
+    "is_primary": false
+  }
+},
+{
+  "model": "store.productimage",
+  "pk": 58,
+  "fields": {
+    "product": 17,
+    "image": "products/cushion_cover.jpg",
+    "is_primary": false
+  }
+},
+{
+  "model": "store.productimage",
+  "pk": 59,
+  "fields": {
+    "product": 17,
+    "image": "products/cushion_cover_2.jpg",
+    "is_primary": true
+  }
+},
+{
+  "model": "store.productimage",
+  "pk": 60,
+  "fields": {
+    "product": 16,
+    "image": "products/cotton_bedsheet.jpg",
+    "is_primary": true
+  }
+},
+{
+  "model": "store.productimage",
+  "pk": 61,
+  "fields": {
+    "product": 16,
+    "image": "products/cotton_bedsheet_2.jpg",
+    "is_primary": false
+  }
+},
+{
+  "model": "store.productimage",
+  "pk": 62,
+  "fields": {
+    "product": 15,
+    "image": "products/wool_cotton_stole.jpg",
+    "is_primary": true
+  }
+},
+{
+  "model": "store.productimage",
+  "pk": 63,
+  "fields": {
+    "product": 15,
+    "image": "products/wool_cotton_stole_2.jpg",
+    "is_primary": false
+  }
+},
+{
+  "model": "store.productimage",
+  "pk": 64,
+  "fields": {
+    "product": 14,
+    "image": "products/cotton_dupatta.jpg",
+    "is_primary": true
+  }
+},
+{
+  "model": "store.productimage",
+  "pk": 65,
+  "fields": {
+    "product": 14,
+    "image": "products/cotton_dupatta_2.jpg",
+    "is_primary": false
+  }
+},
+{
+  "model": "store.productimage",
+  "pk": 66,
+  "fields": {
+    "product": 13,
+    "image": "products/cotton_dress.jpg",
+    "is_primary": true
+  }
+},
+{
+  "model": "store.productimage",
+  "pk": 67,
+  "fields": {
+    "product": 13,
+    "image": "products/cotton_dress_2.jpg",
+    "is_primary": false
+  }
+},
+{
+  "model": "store.productimage",
+  "pk": 68,
+  "fields": {
+    "product": 12,
+    "image": "products/cotton_kurti.jpg",
+    "is_primary": true
+  }
+},
+{
+  "model": "store.productimage",
+  "pk": 69,
+  "fields": {
+    "product": 12,
+    "image": "products/cotton_kurti_2.jpg",
+    "is_primary": false
+  }
+},
+{
+  "model": "store.productimage",
+  "pk": 70,
+  "fields": {
+    "product": 11,
+    "image": "products/cotton_slub.jpg",
+    "is_primary": true
+  }
+},
+{
+  "model": "store.productimage",
+  "pk": 71,
+  "fields": {
+    "product": 11,
+    "image": "products/cotton_slub_2.jpg",
+    "is_primary": false
+  }
+},
+{
+  "model": "store.productimage",
+  "pk": 72,
+  "fields": {
+    "product": 10,
+    "image": "products/cotton_angavastram.png",
+    "is_primary": true
+  }
+},
+{
+  "model": "store.productimage",
+  "pk": 73,
+  "fields": {
+    "product": 10,
+    "image": "products/cotton_angavastram_2.jpg",
+    "is_primary": false
+  }
+},
+{
+  "model": "store.productimage",
+  "pk": 74,
+  "fields": {
+    "product": 9,
+    "image": "products/cotton_veshti_izKVEDT.jpg",
+    "is_primary": true
+  }
+},
+{
+  "model": "store.productimage",
+  "pk": 75,
+  "fields": {
+    "product": 9,
+    "image": "products/cotton_veshti_2.jpg",
+    "is_primary": false
+  }
+},
+{
+  "model": "store.productimage",
+  "pk": 76,
+  "fields": {
+    "product": 8,
+    "image": "products/cotton_shirt.jpg",
+    "is_primary": true
+  }
+},
+{
+  "model": "store.productimage",
+  "pk": 77,
+  "fields": {
+    "product": 8,
+    "image": "products/cotton_shirt_2.jpg",
+    "is_primary": false
+  }
+},
+{
+  "model": "store.productimage",
+  "pk": 78,
+  "fields": {
+    "product": 7,
+    "image": "products/soft_silk.jpg",
+    "is_primary": true
+  }
+},
+{
+  "model": "store.productimage",
+  "pk": 79,
+  "fields": {
+    "product": 7,
+    "image": "products/soft_silk_2.jpg",
+    "is_primary": false
+  }
+},
+{
+  "model": "store.productimage",
+  "pk": 80,
+  "fields": {
+    "product": 6,
+    "image": "products/linen_saree.jpg",
+    "is_primary": true
+  }
+},
+{
+  "model": "store.productimage",
+  "pk": 81,
+  "fields": {
+    "product": 6,
+    "image": "products/linen_saree_2.jpg",
+    "is_primary": false
+  }
+},
+{
+  "model": "store.productimage",
+  "pk": 82,
+  "fields": {
+    "product": 5,
+    "image": "products/mangalagiri.jpg",
+    "is_primary": true
+  }
+},
+{
+  "model": "store.productimage",
+  "pk": 83,
+  "fields": {
+    "product": 5,
+    "image": "products/mangalagiri_2.jpg",
+    "is_primary": false
+  }
+},
+{
+  "model": "store.productimage",
+  "pk": 84,
+  "fields": {
+    "product": 4,
+    "image": "products/kovai_cotton.jpg",
+    "is_primary": true
+  }
+},
+{
+  "model": "store.productimage",
+  "pk": 85,
+  "fields": {
+    "product": 4,
+    "image": "products/kovai_cotton_2.jpg",
+    "is_primary": false
+  }
+},
+{
+  "model": "store.productimage",
+  "pk": 88,
+  "fields": {
+    "product": 2,
+    "image": "products/kanchipuram_saree_AQTmWIC.png",
+    "is_primary": true
+  }
+},
+{
+  "model": "store.productimage",
+  "pk": 89,
+  "fields": {
+    "product": 2,
+    "image": "products/kanchipuram_saree.png",
+    "is_primary": false
+  }
+},
+{
+  "model": "store.productimage",
+  "pk": 90,
+  "fields": {
+    "product": 1,
+    "image": "products/chettinad_dqeUG2F.jpg",
+    "is_primary": true
+  }
+},
+{
+  "model": "store.productimage",
+  "pk": 91,
+  "fields": {
+    "product": 1,
+    "image": "products/chettinad_2_okJG0pW.jpg",
+    "is_primary": false
+  }
+},
+{
+  "model": "store.productimage",
+  "pk": 92,
+  "fields": {
+    "product": 3,
+    "image": "products/chettinad_cotton_mustard.avif",
+    "is_primary": true
+  }
+},
+{
+  "model": "store.productimage",
+  "pk": 93,
+  "fields": {
+    "product": 3,
+    "image": "products/chettinad_mustard_2.avif",
+    "is_primary": false
+  }
+},
+{
+  "model": "orders.coupon",
+  "pk": 1,
+  "fields": {
+    "code": "WELCOME10",
+    "description": "10% off on orders above Rs.500 (max Rs.200)",
+    "discount_type": "percent",
+    "value": "10.00",
+    "min_order": "500.00",
+    "max_discount": "200.00",
+    "valid_from": "2026-12-01T16:31:17.795Z",
+    "valid_to": "2027-03-01T16:31:17.795Z",
+    "usage_limit": 500,
+    "used_count": 4,
+    "is_active": true
+  }
+},
+{
+  "model": "orders.coupon",
+  "pk": 2,
+  "fields": {
+    "code": "SAVE200",
+    "description": "Flat Rs.200 off on orders above Rs.1999",
+    "discount_type": "flat",
+    "value": "200.00",
+    "min_order": "1999.00",
+    "max_discount": null,
+    "valid_from": "2026-12-01T16:31:17.795Z",
+    "valid_to": "2027-03-01T16:31:17.795Z",
+    "usage_limit": 200,
+    "used_count": 0,
+    "is_active": true
+  }
+},
+{
+  "model": "orders.offer",
+  "pk": 1,
+  "fields": {
+    "title": "Festive Handloom Sale",
+    "description": "Flat 15% off on all sarees this month.",
+    "discount_percent": 15,
+    "category": 1,
+    "banner": "",
+    "start_date": "2026-12-01",
+    "end_date": "2026-12-31",
+    "is_active": true
+  }
+},
+{
+  "model": "orders.cart",
+  "pk": 1,
+  "fields": {
+    "user": [
+      "testuser@example.com"
+    ]
+  }
+},
+{
+  "model": "orders.cart",
+  "pk": 2,
+  "fields": {
+    "user": [
+      "devikamani1512@gmail.com"
+    ]
+  }
+},
+{
+  "model": "orders.cart",
+  "pk": 3,
+  "fields": {
+    "user": [
+      "thilagu97003@gmail.com"
+    ]
+  }
+},
+{
+  "model": "orders.cart",
+  "pk": 4,
+  "fields": {
+    "user": [
+      "rajantony321@gmail.com"
+    ]
+  }
+},
+{
+  "model": "orders.cartitem",
+  "pk": 6,
+  "fields": {
+    "cart": 3,
+    "product": 12,
+    "quantity": 1
+  }
+},
+{
+  "model": "orders.wishlist",
+  "pk": 2,
+  "fields": {
+    "user": [
+      "rajantony321@gmail.com"
+    ],
+    "product": 8
+  }
+},
+{
+  "model": "orders.order",
+  "pk": 1,
+  "fields": {
+    "user": [
+      "testuser@example.com"
+    ],
+    "status": "placed",
+    "full_name": "Test User",
+    "phone": "9876543210",
+    "address": "12 Main Street, Virudhunagar, Tamil Nadu",
+    "pincode": "626001",
+    "subtotal": "598.00",
+    "discount": "59.80",
+    "total": "598.20",
+    "coupon": 1,
+    "razorpay_order_id": "mock_order_1956eae064184b",
+    "razorpay_payment_id": "mock_pay_56721b52a44a47",
+    "payment_status": "paid",
+    "courier_name": "",
+    "tracking_id": "",
+    "cancel_reason": "",
+    "cancelled_at": null,
+    "refund_status": "none",
+    "refund_amount": "0.00",
+    "refund_id": "",
+    "created_at": "2026-12-02T07:07:02.905Z"
+  }
+},
+{
+  "model": "orders.order",
+  "pk": 2,
+  "fields": {
+    "user": [
+      "devikamani1512@gmail.com"
+    ],
+    "status": "delivered",
+    "full_name": "devika",
+    "phone": "9876543210",
+    "address": "2/537, alangulam, madurai, Tamil Nadu",
+    "pincode": "626132",
+    "subtotal": "4499.00",
+    "discount": "200.00",
+    "total": "4299.00",
+    "coupon": 1,
+    "razorpay_order_id": "mock_order_e12fb71903c944",
+    "razorpay_payment_id": "mock_pay_e87f1d5aa86e47",
+    "payment_status": "paid",
+    "courier_name": "",
+    "tracking_id": "",
+    "cancel_reason": "",
+    "cancelled_at": null,
+    "refund_status": "none",
+    "refund_amount": "0.00",
+    "refund_id": "",
+    "created_at": "2026-12-03T06:01:31.729Z"
+  }
+},
+{
+  "model": "orders.order",
+  "pk": 3,
+  "fields": {
+    "user": [
+      "thilagu97003@gmail.com"
+    ],
+    "status": "delivered",
+    "full_name": "Thilagu",
+    "phone": "6369982741",
+    "address": "1234, main road, sivakasi, madurai, Tamil Nadu",
+    "pincode": "626131",
+    "subtotal": "849.00",
+    "discount": "84.90",
+    "total": "824.10",
+    "coupon": 1,
+    "razorpay_order_id": "mock_order_1fe4cd1c27d04b",
+    "razorpay_payment_id": "mock_pay_b17e8fd47cc24a",
+    "payment_status": "paid",
+    "courier_name": "",
+    "tracking_id": "",
+    "cancel_reason": "",
+    "cancelled_at": null,
+    "refund_status": "none",
+    "refund_amount": "0.00",
+    "refund_id": "",
+    "created_at": "2026-12-03T08:15:51.359Z"
+  }
+},
+{
+  "model": "orders.order",
+  "pk": 4,
+  "fields": {
+    "user": [
+      "rajantony321@gmail.com"
+    ],
+    "status": "delivered",
+    "full_name": "Anthonyraj",
+    "phone": "9876543210",
+    "address": "987, west street, coimbatore, Tamil Nadu",
+    "pincode": "626131",
+    "subtotal": "999.00",
+    "discount": "99.90",
+    "total": "959.10",
+    "coupon": 1,
+    "razorpay_order_id": "mock_order_10d86b2a314e41",
+    "razorpay_payment_id": "mock_pay_7cf1073d9a9e44",
+    "payment_status": "paid",
+    "courier_name": "",
+    "tracking_id": "",
+    "cancel_reason": "",
+    "cancelled_at": null,
+    "refund_status": "none",
+    "refund_amount": "0.00",
+    "refund_id": "",
+    "created_at": "2026-12-03T08:52:08.339Z"
+  }
+},
+{
+  "model": "orders.order",
+  "pk": 5,
+  "fields": {
+    "user": [
+      "rajantony321@gmail.com"
+    ],
+    "status": "cancelled",
+    "full_name": "Anthonyraj",
+    "phone": "9876543210",
+    "address": "456, west street,, chennai, Tamil Nadu",
+    "pincode": "626151",
+    "subtotal": "1299.00",
+    "discount": "0.00",
+    "total": "1299.00",
+    "coupon": null,
+    "razorpay_order_id": "mock_order_208a30e6b4b848",
+    "razorpay_payment_id": "mock_pay_3e5adb490b174a",
+    "payment_status": "paid",
+    "courier_name": "",
+    "tracking_id": "",
+    "cancel_reason": "Cancelled by store",
+    "cancelled_at": "2026-12-03T10:49:39.154Z",
+    "refund_status": "refunded",
+    "refund_amount": "1299.00",
+    "refund_id": "mock_rfnd_f000ada01ca441",
+    "created_at": "2026-12-03T10:45:35.698Z"
+  }
+},
+{
+  "model": "orders.orderitem",
+  "pk": 1,
+  "fields": {
+    "order": 1,
+    "product": 23,
+    "name": "Indigo Jacquard Pouch",
+    "price": "299.00",
+    "quantity": 2
+  }
+},
+{
+  "model": "orders.orderitem",
+  "pk": 2,
+  "fields": {
+    "order": 2,
+    "product": 7,
+    "name": "Soft Silk Saree - Peacock Green",
+    "price": "4499.00",
+    "quantity": 1
+  }
+},
+{
+  "model": "orders.orderitem",
+  "pk": 3,
+  "fields": {
+    "order": 3,
+    "product": 12,
+    "name": "Cotton Kurti - Coral",
+    "price": "849.00",
+    "quantity": 1
+  }
+},
+{
+  "model": "orders.orderitem",
+  "pk": 4,
+  "fields": {
+    "order": 4,
+    "product": 8,
+    "name": "Handloom Cotton Shirt - Indigo",
+    "price": "999.00",
+    "quantity": 1
+  }
+},
+{
+  "model": "orders.orderitem",
+  "pk": 5,
+  "fields": {
+    "order": 5,
+    "product": 1,
+    "name": "Chettinad Cotton Saree - Pink",
+    "price": "1299.00",
+    "quantity": 1
+  }
+},
+{
+  "model": "orders.ordertracking",
+  "pk": 1,
+  "fields": {
+    "order": 1,
+    "status": "placed",
+    "note": "Order placed. Payment received.",
+    "created_at": "2026-12-02T07:07:03.106Z"
+  }
+},
+{
+  "model": "orders.ordertracking",
+  "pk": 2,
+  "fields": {
+    "order": 2,
+    "status": "placed",
+    "note": "Order placed. Payment received.",
+    "created_at": "2026-12-03T06:02:44.316Z"
+  }
+},
+{
+  "model": "orders.ordertracking",
+  "pk": 3,
+  "fields": {
+    "order": 2,
+    "status": "shipped",
+    "note": "Status updated to Shipped",
+    "created_at": "2026-12-03T06:04:14.423Z"
+  }
+},
+{
+  "model": "orders.ordertracking",
+  "pk": 4,
+  "fields": {
+    "order": 2,
+    "status": "delivered",
+    "note": "Status updated to Delivered",
+    "created_at": "2026-12-03T06:04:43.114Z"
+  }
+},
+{
+  "model": "orders.ordertracking",
+  "pk": 5,
+  "fields": {
+    "order": 3,
+    "status": "placed",
+    "note": "Order placed. Payment received.",
+    "created_at": "2026-12-03T08:16:40.469Z"
+  }
+},
+{
+  "model": "orders.ordertracking",
+  "pk": 6,
+  "fields": {
+    "order": 3,
+    "status": "out_for_delivery",
+    "note": "Status updated to Out for Delivery",
+    "created_at": "2026-12-03T08:17:38.102Z"
+  }
+},
+{
+  "model": "orders.ordertracking",
+  "pk": 7,
+  "fields": {
+    "order": 3,
+    "status": "delivered",
+    "note": "Status updated to Delivered",
+    "created_at": "2026-12-03T08:46:36.504Z"
+  }
+},
+{
+  "model": "orders.ordertracking",
+  "pk": 8,
+  "fields": {
+    "order": 4,
+    "status": "placed",
+    "note": "Order placed. Payment received.",
+    "created_at": "2026-12-03T08:52:29.195Z"
+  }
+},
+{
+  "model": "orders.ordertracking",
+  "pk": 9,
+  "fields": {
+    "order": 4,
+    "status": "shipped",
+    "note": "Status updated to Shipped",
+    "created_at": "2026-12-03T08:53:03.708Z"
+  }
+},
+{
+  "model": "orders.ordertracking",
+  "pk": 10,
+  "fields": {
+    "order": 4,
+    "status": "delivered",
+    "note": "Status updated to Delivered",
+    "created_at": "2026-12-03T08:55:26.660Z"
+  }
+},
+{
+  "model": "orders.ordertracking",
+  "pk": 11,
+  "fields": {
+    "order": 5,
+    "status": "placed",
+    "note": "Order placed. Payment received.",
+    "created_at": "2026-12-03T10:45:51.056Z"
+  }
+},
+{
+  "model": "orders.ordertracking",
+  "pk": 12,
+  "fields": {
+    "order": 5,
+    "status": "shipped",
+    "note": "Status updated to Shipped",
+    "created_at": "2026-12-03T10:47:15.831Z"
+  }
+},
+{
+  "model": "orders.ordertracking",
+  "pk": 13,
+  "fields": {
+    "order": 5,
+    "status": "cancelled",
+    "note": "Order cancelled. Refund of Rs.1299.00 initiated to your original payment method (Ref: mock_rfnd_f000ada01ca441). It takes 5-7 working days.",
+    "created_at": "2026-12-03T10:49:39.157Z"
+  }
+},
+{
+  "model": "orders.review",
+  "pk": 1,
+  "fields": {
+    "user": [
+      "rajantony321@gmail.com"
+    ],
+    "product": 8,
+    "order": 4,
+    "rating": 4,
+    "comment": "Handloom crafts",
+    "created_at": "2026-12-03T08:56:38.484Z"
+  }
+},
+{
+  "model": "orders.review",
+  "pk": 2,
+  "fields": {
+    "user": [
+      "thilagu97003@gmail.com"
+    ],
+    "product": 12,
+    "order": 3,
+    "rating": 5,
+    "comment": "good quality kurti from hsndloom crafts loved it.. thank you for safe and fastest delivery",
+    "created_at": "2026-12-03T10:51:56.964Z"
+  }
+},
+{
+  "model": "core.sitesetting",
+  "pk": 1,
+  "fields": {
+    "store_name": "Handloom Crafts",
+    "tagline": "Handcrafted in every thread",
+    "logo": "",
+    "announcement": "Free shipping above ₹999 | Use code WELCOME10 for 10% off",
+    "hero_title": "Timeless Handloom, Crafted by Hand",
+    "hero_subtitle": "Authentic cotton and silk sarees, kurtas and home textiles woven by Tamil Nadu artisans",
+    "about_text": "Handloom Craft brings you authentic hand-woven fabrics from the skilled weavers of Tamil Nadu. Every saree, shirt and home textile is made with traditional weaving techniques, using natural fibres like cotton and silk. We share the fabric details, weave type and care instructions for every product, so you always know exactly what you are wearing. By choosing handloom, you support local weavers and keep a centuries-old craft alive.",
+    "contact_email": "handloom@gmail.com",
+    "contact_phone": "+91 98765 43210",
+    "address": "Handloom Crafts Store, Kamaraj Street, Virudhunagar, Tamil Nadu - 626131",
+    "instagram": "",
+    "facebook": "",
+    "twitter": "",
+    "whatsapp": "919876543210",
+    "footer_text": "© 2026 Handloom Crafts. All rights reserved.",
+    "shipping_charge": "60.00",
+    "free_shipping_above": "999.00"
+  }
+},
+{
+  "model": "core.banner",
+  "pk": 1,
+  "fields": {
+    "title": "New Silk Collection",
+    "subtitle": "Rich silk sarees for every celebration",
+    "image": "banners/banner-1.jpg",
+    "link": "/shop?category=sarees",
+    "order": 1,
+    "is_active": true
+  }
+},
+{
+  "model": "core.banner",
+  "pk": 2,
+  "fields": {
+    "title": "Everyday Cotton Comfort",
+    "subtitle": "Breathable handloom cotton for daily wear",
+    "image": "banners/banner-2.jpg",
+    "link": "/shop",
+    "order": 2,
+    "is_active": true
+  }
+},
+{
+  "model": "core.banner",
+  "pk": 3,
+  "fields": {
+    "title": "Festive Offers",
+    "subtitle": "Use code WELCOME10 for 10% off",
+    "image": "banners/banner-3.jpg",
+    "link": "/shop",
+    "order": 3,
+    "is_active": true
+  }
+},
+{
+  "model": "core.contactmessage",
+  "pk": 1,
+  "fields": {
+    "name": "devika",
+    "email": "devikamani1512@gmail.com",
+    "phone": "9876543210",
+    "subject": "soft silk saree",
+    "message": "hiiii your products is good",
+    "is_resolved": false,
+    "created_at": "2026-12-03T06:07:07.094Z"
+  }
+},
+{
+  "model": "core.contactmessage",
+  "pk": 2,
+  "fields": {
+    "name": "Anthonyraj",
+    "email": "rajantony321@gmail.com",
+    "phone": "9876542476",
+    "subject": "mens wear",
+    "message": "need angavashtram room handloom crafts",
+    "is_resolved": false,
+    "created_at": "2026-12-03T10:03:15.483Z"
+  }
+},
+{
+  "model": "core.testimonial",
+  "pk": 1,
+  "fields": {
+    "name": "Meenakshi R.",
+    "location": "Madurai",
+    "rating": 5,
+    "text": "The cotton saree feels exactly like the description. The fabric details on the product page helped me choose the right weight for summer.",
+    "is_active": true,
+    "order": 1
+  }
+},
+{
+  "model": "core.testimonial",
+  "pk": 2,
+  "fields": {
+    "name": "Karthik S.",
+    "location": "Chennai",
+    "rating": 5,
+    "text": "Ordered a veshti and angavastram for a family function. Good quality, and the order tracking updates were clear.",
+    "is_active": true,
+    "order": 2
+  }
+},
+{
+  "model": "core.testimonial",
+  "pk": 3,
+  "fields": {
+    "name": "Divya Lakshmi",
+    "location": "Coimbatore",
+    "rating": 4,
+    "text": "Lovely colours and a very easy checkout. The care instructions on every product are a nice touch.",
+    "is_active": true,
+    "order": 3
+  }
+},
+{
+  "model": "core.testimonial",
+  "pk": 4,
+  "fields": {
+    "name": "Arun Kumar",
+    "location": "Virudhunagar",
+    "rating": 5,
+    "text": "Smooth website and quick support. The coupon worked at checkout and the bedsheet is soft and breathable.",
+    "is_active": true,
+    "order": 4
+  }
+},
+{
+  "model": "core.blogpost",
+  "pk": 1,
+  "fields": {
+    "title": "Warp and Weft: How a Saree Is Woven",
+    "slug": "warp-and-weft-how-a-saree-is-woven",
+    "excerpt": "Every handloom fabric starts with two sets of threads. Here is how they come together on the loom.",
+    "content": "Every woven fabric is made from two sets of threads. The warp threads run along the length of the fabric and are stretched tight on the loom. The weft threads run across the width and are passed over and under the warp, one row at a time.\n\nOn a handloom, the weaver lifts different sets of warp threads using pedals and passes the weft through with a shuttle. The pattern you see in a saree border, from simple stripes to temple motifs, comes from how the warp threads are lifted before each pass.\n\nThe simplest interlacing is called plain weave, where the weft goes over one warp thread and under the next. Cotton sarees, shirts and veshtis are mostly plain weave. Twill and jacquard are other common weaves that create diagonal lines or detailed motifs.\n\nBecause each piece is woven by hand, small variations in the thread are normal. These slight irregularities are part of what makes a handloom fabric look and feel different from a machine-made one.",
+    "image": "blog/blog-1.jpg",
+    "author": "Handloom Crafts",
+    "is_published": true,
+    "created_at": "2026-12-02T07:50:10.426Z"
+  }
+},
+{
+  "model": "core.blogpost",
+  "pk": 2,
+  "fields": {
+    "title": "How to Care for Your Silk Saree",
+    "slug": "how-to-care-for-your-silk-saree",
+    "excerpt": "Silk is a natural protein fibre and needs gentle handling. A few simple habits will keep your saree looking new for years.",
+    "content": "Silk is a protein fibre, so it reacts badly to harsh detergents, hot water and direct sunlight. For heavily woven or zari sarees, dry cleaning is the safest choice, at least for the first few washes.\n\nAfter wearing, air the saree in the shade for a few hours before folding it. This lets moisture and perfume escape, which helps prevent stains and odours from settling into the fabric.\n\nStore silk sarees folded in a soft muslin or cotton cloth rather than plastic. Plastic traps moisture. Refold the saree along different lines every few months, because creases that stay in one place for too long can weaken the threads.\n\nKeep zari borders away from rough surfaces and avoid spraying perfume directly on the saree. Always check the care instructions on each product page before washing.",
+    "image": "blog/blog-2.jpg",
+    "author": "Handloom Crafts",
+    "is_published": true,
+    "created_at": "2026-12-02T07:50:10.443Z"
+  }
+},
+{
+  "model": "core.blogpost",
+  "pk": 3,
+  "fields": {
+    "title": "Cotton or Linen: Choosing the Right Fabric",
+    "slug": "cotton-or-linen-choosing-the-right-fabric",
+    "excerpt": "Both are breathable and perfect for warm weather, but they feel and behave differently. Here is how to choose.",
+    "content": "Cotton comes from the fibres that grow around the seeds of the cotton plant. It is soft, absorbent and easy to care for, which is why it is the most common fabric in everyday handloom wear. Cotton also gets softer after every wash.\n\nLinen is made from the flax plant. The fibres are stronger and stiffer than cotton, so linen feels crisp and has a natural slub texture. It dries quickly and stays cool, but it wrinkles easily.\n\nGSM, or grams per square metre, tells you how heavy a fabric is. A light cotton saree may be around 100 GSM, while a terry towel can be 400 GSM or more. Higher GSM means a thicker, heavier fabric, and lower GSM means a lighter, flowy one.\n\nFor daily wear and humid weather, soft cotton is a safe choice. If you like a crisp, structured look and do not mind creases, linen is worth trying. A cotton-linen blend gives you a bit of both.",
+    "image": "blog/blog-3.jpg",
+    "author": "Handloom Crafts",
+    "is_published": true,
+    "created_at": "2026-12-02T07:50:10.459Z"
+  }
+},
+{
+  "model": "token_blacklist.outstandingtoken",
+  "pk": 1,
+  "fields": {
+    "user": [
+      "testuser@example.com"
+    ],
+    "jti": "459b8dba978c4cc4b0b0598d9aa9448a",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc5NjgwMDAyMiwiaWF0IjoxNzk2MTk1MjIyLCJqdGkiOiI0NTliOGRiYTk3OGM0Y2M0YjBiMDU5OGQ5YWE5NDQ4YSIsInVzZXJfaWQiOiIyIn0.sZCMRIYR1PFxT9uXVgMoxmy142wcKFdZuZ_hRF68vgE",
+    "created_at": "2026-12-02T07:07:02.782Z",
+    "expires_at": "2026-12-09T07:07:02Z"
+  }
+},
+{
+  "model": "token_blacklist.outstandingtoken",
+  "pk": 2,
+  "fields": {
+    "user": [
+      "devikamani1512@gmail.com"
+    ],
+    "jti": "03ba4ca2ff1d44eda598fda4066085a6",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc5Njg4MjM3NCwiaWF0IjoxNzk2Mjc3NTc0LCJqdGkiOiIwM2JhNGNhMmZmMWQ0NGVkYTU5OGZkYTQwNjYwODVhNiIsInVzZXJfaWQiOiI4In0.TmCPohG37wMav6jg02LHmg1RL7eIxkZ5OA8esbN-WBQ",
+    "created_at": "2026-12-03T05:59:34.232Z",
+    "expires_at": "2026-12-10T05:59:34Z"
+  }
+},
+{
+  "model": "token_blacklist.outstandingtoken",
+  "pk": 3,
+  "fields": {
+    "user": [
+      "thilagu97003@gmail.com"
+    ],
+    "jti": "aeb3146fb7f24aa3b0ad1165e8162ec0",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc5Njg5MDQyNiwiaWF0IjoxNzk2Mjg1NjI2LCJqdGkiOiJhZWIzMTQ2ZmI3ZjI0YWEzYjBhZDExNjVlODE2MmVjMCIsInVzZXJfaWQiOiI0In0.wPPj82ziWD82_FTnTtCazl3yK1_qd1Bjc071IVXuxx4",
+    "created_at": "2026-12-03T08:13:46.357Z",
+    "expires_at": "2026-12-10T08:13:46Z"
+  }
+},
+{
+  "model": "token_blacklist.outstandingtoken",
+  "pk": 4,
+  "fields": {
+    "user": [
+      "rajantony321@gmail.com"
+    ],
+    "jti": "70c559f30e5c4a44b1675b72632383a2",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc5Njg5MjU2OSwiaWF0IjoxNzk2Mjg3NzY5LCJqdGkiOiI3MGM1NTlmMzBlNWM0YTQ0YjE2NzViNzI2MzIzODNhMiIsInVzZXJfaWQiOiI5In0.hGLjWmDbSmpyrXqVD3AzdYBOLcnKdHHIHJNBpphwl2Y",
+    "created_at": "2026-12-03T08:49:29.215Z",
+    "expires_at": "2026-12-10T08:49:29Z"
+  }
+},
+{
+  "model": "token_blacklist.outstandingtoken",
+  "pk": 5,
+  "fields": {
+    "user": [
+      "thilagu97003@gmail.com"
+    ],
+    "jti": "7778a5ad48b94818ac38cdfc062952f0",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc5Njg5OTg0MiwiaWF0IjoxNzk2Mjk1MDQyLCJqdGkiOiI3Nzc4YTVhZDQ4Yjk0ODE4YWMzOGNkZmMwNjI5NTJmMCIsInVzZXJfaWQiOiI0In0.VuyRYHx_zJa1LfOeq668Mf3lv4o-bV7hb30ujng3af8",
+    "created_at": "2026-12-03T10:50:42.891Z",
+    "expires_at": "2026-12-10T10:50:42Z"
+  }
+},
+{
+  "model": "token_blacklist.outstandingtoken",
+  "pk": 6,
+  "fields": {
+    "user": [
+      "thilagu97003@gmail.com"
+    ],
+    "jti": "24cbc1b308934359b1ec5975752462c9",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc5NjkwOTU1NywiaWF0IjoxNzk2MzA0NzU3LCJqdGkiOiIyNGNiYzFiMzA4OTM0MzU5YjFlYzU5NzU3NTI0NjJjOSIsInVzZXJfaWQiOiI0In0.edYVUxpXUElvWu6ecilM2uYctmrPedAoIxbsEArJLGA",
+    "created_at": "2026-12-03T13:32:37.060Z",
+    "expires_at": "2026-12-10T13:32:37Z"
+  }
+},
+{
+  "model": "token_blacklist.blacklistedtoken",
+  "pk": 1,
+  "fields": {
+    "token": 2,
+    "blacklisted_at": "2026-12-03T07:47:50.567Z"
+  }
+},
+{
+  "model": "token_blacklist.blacklistedtoken",
+  "pk": 2,
+  "fields": {
+    "token": 3,
+    "blacklisted_at": "2026-12-03T08:47:52.605Z"
+  }
+}
+]
